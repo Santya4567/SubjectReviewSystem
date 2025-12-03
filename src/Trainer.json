@@ -1,0 +1,39 @@
+{
+  "trainer": [
+    {
+      "name": "abc",
+      "email": "ab@gmail.com",
+      "pssword": "13245",
+      "contact": "7575848491",
+      "Subject": "webtech",
+      "id": "f731"
+    },
+    {
+      "id": "c5d3",
+      "username": "",
+      "email": "santoshkarade45@gmail.com",
+      "contact": "8494831511",
+      "password": "343434",
+      "subject": "wetech",
+      "name": "sabtosh "
+    },
+    {
+      "id": "43f3",
+      "username": "",
+      "email": "santoshkarade45@gmail.com",
+      "contact": "8494831511",
+      "password": "343434",
+      "subject": "wetech",
+      "name": "sabtosh "
+    },
+    {
+      "id": "c5ce",
+      "username": "",
+      "email": "sa@gmail.com",
+      "contact": "1234567890",
+      "password": "454545",
+      "subject": "webteh",
+      "name": "santosh"
+    }
+  ]
+}

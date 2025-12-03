@@ -1,0 +1,77 @@
+{
+  "student": [
+    {
+      "id": "b2e1",
+      "name": "santosh",
+      "email": "santoshkarade45@gmail.com",
+      "contact": "01234567890",
+      "address": "npani",
+      "gender": "Male",
+      "qualification": "BCA",
+      "achievement": "runner",
+      "certifications": "SQL",
+      "projectTitle": "petscare",
+      "Percentage": "54",
+      "webTech": "1*",
+      "sql": "1*",
+      "react": "1*",
+      "java": "1*",
+      "testing": "1*",
+      "python": "1*",
+      "skills": [
+        "SQL",
+        "Java"
+      ],
+      "image": "blob:http://localhost:5173/7f9d198d-973e-49cc-aced-aa98f935b513"
+    },
+    {
+      "id": "3080",
+      "name": "Ram",
+      "email": "Ramkarade45@gmail.com",
+      "contact": "01234567890",
+      "address": "npani",
+      "gender": "Male",
+      "qualification": "M.Sc",
+      "achievement": "runner",
+      "certifications": "SQL",
+      "projectTitle": "petscare",
+      "Percentage": "65%",
+      "webTech": "1*",
+      "sql": "1*",
+      "react": "1*",
+      "java": "2",
+      "testing": "1*",
+      "python": "1",
+      "skills": [
+        "Java"
+      ],
+      "image": "blob:http://localhost:5173/fd96e093-abb9-42ac-aac9-38be8bd25d78"
+    },
+    {
+      "id": "a72d",
+      "name": "Priya Deshmukh",
+      "email": "priyadesh@gmail.com",
+      "contact": "01234567892",
+      "address": "Kolhapur",
+      "gender": "Female",
+      "qualification": "MCA",
+      "achievement": "Hackathon Winner",
+      "certifications": "Java",
+      "projectTitle": "E-commerce Site",
+      "Percentage": "78",
+      "webTech": "3",
+      "sql": "1*",
+      "react": "2",
+      "java": "2*",
+      "testing": "1*",
+      "python": "1",
+      "skills": [
+        "Java",
+        "SQL",
+        "WebTech",
+        "Testing"
+      ],
+      "image": "blob:http://localhost:5173/c233c467-0db1-4cd5-893e-55bc2c0bdc1b"
+    }
+  ]
+}
